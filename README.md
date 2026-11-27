@@ -9,7 +9,7 @@
 
 独立研究アーカイブ / Independent Research Archive
 主言語：日本語 / Primary Language: Japanese
-最終更新 / Last Updated：2026/11/18
+最終更新 / Last Updated：2026/11/27
 
 ---
 
@@ -585,6 +585,8 @@ https://github.com/tamayuraotomepsyke-mahoroba/mahorobastudies/issues
 
 - Log 104 Supplement A　ノマド式書斎実装における、無番地エリアの振る舞い方
   ――身体同期と0123-1が結ぶ「スタバ書斎禁止✕」と熱々ガレットの報酬動線
+
+- 《2026/11/27時点：原典保存：解説無》まほろば昴コア：ジェミニパーソナル全文
 
 ---
 
