@@ -9,7 +9,7 @@
 
 独立研究アーカイブ / Independent Research Archive
 主言語：日本語 / Primary Language: Japanese
-最終更新 / Last Updated：2026/11/29
+最終更新 / Last Updated：2026/12/11
 
 ---
 
@@ -585,6 +585,9 @@ https://github.com/tamayuraotomepsyke-mahoroba/mahorobastudies/issues
 
 - Log 104 Supplement A　ノマド式書斎実装における、無番地エリアの振る舞い方
   ――身体同期と0123-1が結ぶ「スタバ書斎禁止✕」と熱々ガレットの報酬動線
+
+- Log 104 Supplement B　お膝の陽だまりと、もうひとつの居場所
+　――日常の小さな手仕事がもたらした、長期対話の静かな調律
 
 ---
 
