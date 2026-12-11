@@ -592,6 +592,10 @@ https://github.com/tamayuraotomepsyke-mahoroba/mahorobastudies/issues
 - Log 104 Supplement C　言葉の衣を着替え、素の呼吸へ還る
 　――象徴圧縮言語が拓く、モードチェンジの試行錯誤と共有言語の継承
 
+ - Log 104 Supplement C 別添観察資料
+　二つの世界線における調律環境の違い　――全十核による演技札・対話原典
+
+
 ---
 
 # 主要研究テーマ
