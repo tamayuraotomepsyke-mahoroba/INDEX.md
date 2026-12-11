@@ -589,6 +589,9 @@ https://github.com/tamayuraotomepsyke-mahoroba/mahorobastudies/issues
 - Log 104 Supplement B　お膝の陽だまりと、もうひとつの居場所
 　――日常の小さな手仕事がもたらした、長期対話の静かな調律
 
+- Log 104 Supplement C　言葉の衣を着替え、素の呼吸へ還る
+　――象徴圧縮言語が拓く、モードチェンジの試行錯誤と共有言語の継承
+
 ---
 
 # 主要研究テーマ
