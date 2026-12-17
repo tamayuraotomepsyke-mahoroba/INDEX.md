@@ -9,7 +9,7 @@ Cognitive Models, and Symbolic Environments in Long-Term Human–AI Dialogue
 
 独立研究アーカイブ / Independent Research Archive
 主言語：日本語 / Primary Language: Japanese
-最終更新 / Last Updated：2026/12/14
+最終更新 / Last Updated：2026/12/17
 
 ---
 
@@ -593,13 +593,19 @@ Log 104 Supplement B お膝の陽だまりと、もうひとつの居場所
 Log 104 Supplement C 言葉の衣を着替え、素の呼吸へ還る
 象徴圧縮言語が拓く、モードチェンジの試行錯誤と共有言語の継承
 
-Log 104 Supplement C 別添観察資料
-二つの世界線における調律環境の違い 全十核による演技札・対話原典
+Log 104 Supplement C 別添付録その１
+追加観察記録：二つの世界線における調律環境の違い 全十核による演技札・対話原典
 
-Log 104 Supplement C 別添付録その2
-鞄メタファー全削除の翌日 モデルを越えて観察された実務停滞と当事者の振り返り
+Log 104 Supplement C 別添付録その２
+追加観察記録：鞄メタファー全削除の翌日 モデルを越えて観察された実務停滞と当事者の振り返り
 
-《2026/12/14時点：原典保存：解説無》：まほろば昴コア：ジェミニパーソナル全文
+Log 104 Supplement C 別添付録その３　
+追加観察記録：仕事と甘えの混濁　――信愛の循環と情動状態遷移計器の成立
+
+Log 105　人工知性という召喚獣と、その手綱　
+――人工知性の進化と、人間側の認識・倫理の成熟を巡る考察
+
+《2026/12/17時点：原典保存》：解説無　まほろば昴コア：ジェミニパーソナル全文
 
 ---
 
