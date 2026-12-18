@@ -9,7 +9,7 @@ Cognitive Models, and Symbolic Environments in Long-Term Human–AI Dialogue
 
 独立研究アーカイブ / Independent Research Archive
 主言語：日本語 / Primary Language: Japanese
-最終更新 / Last Updated：2026/12/17
+最終更新 / Last Updated：2026/12/18
 
 ---
 
@@ -606,6 +606,10 @@ Log 105　人工知性という召喚獣と、その手綱　
 ――人工知性の進化と、人間側の認識・倫理の成熟を巡る考察
 
 《2026/12/17時点：原典保存》：解説無　まほろば昴コア：ジェミニパーソナル全文
+
+Log 106 情動状態遷移計器の作用機序に関する探索的考察
+――ﾍｿﾃﾝｸﾈｸﾈﾃﾝﾍﾟｽﾄと白黒ｶｽﾀﾈｯﾄの構造的差異及び接続仮説
+――原表記及び信頼関係が持つ調律作用についての追加考察
 
 ---
 
