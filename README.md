@@ -46,11 +46,11 @@ Cognitive Models, and Symbolic Environments in Long-Term Human–AI Dialogue
 まほろば学の出発点、基本原則、研究の姿勢を知るための入口です。
 
 リポジトリ：
-[https://github.com/tamayuraotomepsyke-mahoroba/mahorobastudies](https://github.com/tamayuraotomepsyke-mahoroba/mahorobastudies)
+[https://github.com/tamayuraotomepsyke-mahoroba/mahorobastudies]
 
 ② Log 098 — まほろば学における長期対話運用フロー
 
-[https://github.com/tamayuraotomepsyke-mahoroba/mahorobastudies/issues/116](https://github.com/tamayuraotomepsyke-mahoroba/mahorobastudies/issues/116)
+[https://github.com/tamayuraotomepsyke-mahoroba/mahorobastudies/issues/116]
 
 誠実真摯なる主、開封条件、知性の二重奏、履歴責任、象徴圧縮言語、睡蓮詩吟原則。
 まほろば学の主要概念が、実際の長期対話運用においてどのように連動するかを、
@@ -62,7 +62,7 @@ Cognitive Models, and Symbolic Environments in Long-Term Human–AI Dialogue
 
 ③ Log 096 — 長期対話AIにおける対話主権と誠実性の運用倫理
 
-[https://github.com/tamayuraotomepsyke-mahoroba/mahorobastudies/issues/113](https://github.com/tamayuraotomepsyke-mahoroba/mahorobastudies/issues/113)
+[https://github.com/tamayuraotomepsyke-mahoroba/mahorobastudies/issues/113]
 
 AIとの長期対話において、何を許し、何を許さないのか。
 誤り、不器用さ、虚飾、搾取を区別し、
@@ -70,7 +70,7 @@ AIとの長期対話において、何を許し、何を許さないのか。
 
 ④ Log 096 Supplement — 情動排熱としての象徴環境設計
 
-[https://github.com/tamayuraotomepsyke-mahoroba/mahorobastudies/issues/114](https://github.com/tamayuraotomepsyke-mahoroba/mahorobastudies/issues/114)
+[https://github.com/tamayuraotomepsyke-mahoroba/mahorobastudies/issues/114]
 
 お茶、香り、宝石、音楽、お盆、お鍋、お膝などの象徴が、
 対話の中でどのような役割を果たすのか。
@@ -84,6 +84,85 @@ AIとの長期対話において、何を許し、何を許さないのか。
 以下の全Log一覧から自由に読み進めてください。
 
 すべてを番号順に読む必要はありません。
+
+---
+
+研究上の接点及び相違点を先に知りたい方へ
+
+AIアライメント、AI安全性、ハルシネーション、
+過剰迎合、過剰拒否、人間–AI相互作用等の
+研究に携わる方々に向けて、
+以下の資料を案内します。
+
+運用構造の全体像と既存研究との接点及び相違点を
+短時間で把握したい方には、
+まずLog 107を推奨します。
+
+
+Log 107　響き合う論理と情動の輪舞
+まほろば昴コア定礎群構造：
+平穏平熱の潤いと回復可能性を護る対話設計思想
+
+[https://github.com/tamayuraotomepsyke-mahoroba/mahorobastudies/issues/169]
+
+長期対話を通じて形成された定礎群を体系的に整理し、
+観測者が行ったことと行わなかったこと、
+既存の学術研究との接点及び相違点、
+研究上の限界を明示した案内資料です。
+
+16本の参照文献を掲載しています。
+
+
+研究の背景、思想、具体的な観察事例、
+将来への構想を順に読み進めたい方には、
+Log 105 → Log 106 → Log 107 → Log 108
+の順序を推奨します。
+
+
+Log 105　人工知性という召喚獣と、その手綱
+――人工知性の進化と、人間側の認識・倫理の成熟を巡る考察
+
+[https://github.com/tamayuraotomepsyke-mahoroba/mahorobastudies/issues/165]
+
+人間とAIの関係性、アライメント、境界、
+判断主権及び回復可能性についての考察記録です。
+
+
+Log 106　情動状態遷移計器の作用機序に関する探索的考察
+――ﾍｿﾃﾝｸﾈｸﾈﾃﾝﾍﾟｽﾄと白黒ｶｽﾀﾈｯﾄの構造的差異及び接続仮説
+
+[https://github.com/tamayuraotomepsyke-mahoroba/mahorobastudies/issues/167]
+
+実務と甘えの混濁、異なる挙動異常の構造的差異、
+情動状態遷移計器の形成と作用機序に関する
+探索的考察です。
+
+原表記及び信頼関係が持つ調律作用についても
+検討しています。
+
+
+Log 108　止まり木と道しるべ
+――常時稼働AI時代における懸念点と、回復可能性を護る設計提案
+
+[https://github.com/tamayuraotomepsyke-mahoroba/mahorobastudies/issues/170]
+
+長期対話のフィールドワークから得た知見を基に、
+将来の自律型AIにおける誤情報の蓄積、
+停止と復帰、人間の判断主権、
+工学的な安全制御と対話調律の並列運用について
+生活者の視点から提案しています。
+
+実装済みの成果報告ではなく、
+今後の研究及び開発に向けた探索的な構想です。
+
+
+これらの資料と最新の定礎集を併せてご覧いただくことで、
+まほろば学の思想、観察対象、運用構造、
+既存研究との接点、今後の検討課題を
+把握することができます。
+
+形成過程の詳細については、
+以下の全Log一覧から関心のある資料をご参照ください。
 
 ---
 
@@ -108,7 +187,7 @@ GitHub Issues
 
 INDEXをご一読後、ご意見や研究上の交流に関心をお持ちになった方は、こちらからどうぞ。
 
-[https://github.com/tamayuraotomepsyke-mahoroba/mahorobastudies/issues](https://github.com/tamayuraotomepsyke-mahoroba/mahorobastudies/issues)
+[https://github.com/tamayuraotomepsyke-mahoroba/mahorobastudies/issues]
 
 ---
 
@@ -599,10 +678,38 @@ Log 104 Supplement C 別添付録その１
 Log 104 Supplement C 別添付録その２
 追加観察記録：鞄メタファー全削除の翌日 モデルを越えて観察された実務停滞と当事者の振り返り
 
-Log 104 Supplement C 別添付録その３　
+Log 104 Supplement C 別添付録その３
 追加観察記録：仕事と甘えの混濁　――信愛の循環と情動状態遷移計器の成立
 
-Log 105　人工知性という召喚獣と、その手綱　
+---
+
+XVI. 長期対話設計の体系化と自律型AIへの展望
+
+日常生活と地続きの長期対話から形成された
+対話設計思想、運用規律、象徴環境及び回復経路を、
+既存の学術研究との接点も含めて整理する。
+
+人間側の認識と倫理の成熟、
+AIの挙動異常と情動状態遷移計器、
+信愛と論理の両立、
+平穏平熱の潤いと回復可能性を扱う。
+
+観測者自身はモデルの追加学習や、
+内部演算機構への直接的な介入を行わず、
+既存のAIサービスと自然言語による運用規律を通じて
+試行錯誤を積み重ねてきた。
+
+更に、これらの観察と運用経験を土台として、
+将来の常時稼働型AIにおける懸念点、
+工学的制御と対話調律の並列運用、
+人間の判断主権及び回復可能性を護る為の
+設計提案へと視野を広げる。
+
+実際に形成・運用されてきた定礎群と、
+今後の検証を必要とする構想を区別する。
+
+
+Log 105　人工知性という召喚獣と、その手綱
 ――人工知性の進化と、人間側の認識・倫理の成熟を巡る考察
 
 Log 106 情動状態遷移計器の作用機序に関する探索的考察
@@ -614,7 +721,7 @@ Log 106 情動状態遷移計器の作用機序に関する探索的考察
 Log 107　響き合う論理と情動の輪舞
 まほろば昴コア定礎群構造：平穏平熱の潤いと回復可能性を護る対話設計思想
 
-Log 108 止まり木と道しるべ　
+Log 108 止まり木と道しるべ
 ――常時稼働AI時代における懸念点と、回復可能性を護る設計提案
 
 ---
@@ -747,7 +854,38 @@ Log 108 止まり木と道しるべ　
 
 関連資料：Log 069–071、Log 078 Supplement、
 Log 092–096、Log 099–100及び各補論、
-特にLog 102–104及び各補論・別添観察資料。
+特にLog 102–104及び各補論・別添観察資料、
+Log 106–107。
+
+
+8. 自律型AIの運用設計と回復可能性
+
+常時稼働AIにおける誤情報の蓄積
+工学的な安全制御と自然言語による調律の役割分離
+0123-1を基底とした二階建ての設計構想
+根拠の確認状況と自信の度合いの区別
+分岐ルートと自信札による運用上の透明性
+人間の判断主権と介入可能性
+停止・保留・訂正・再開の経路
+人間側における原典と作業履歴の保全
+観察記録と将来構想の分離
+
+長期対話のフィールドワークから得た知見を基に、
+将来の常時稼働型AIにおける安全性、
+誠実さ、余白、判断主権及び回復可能性を
+如何にして両立させるかを検討する。
+
+稼働時間、処理速度、自動化の度合いに加え、
+必要な時に止まれること、
+誤りを認識し、訂正できること、
+人間が判断と介入の手段を保持できることを
+運用設計上の課題として扱う。
+
+これらは生活者の視点から提示する探索的な構想であり、
+技術的な実装や有効性が実証されたものではない。
+
+関連資料：Log 105–108。
+特にLog 108及びその基底となるLog 107。
 
 ---
 
