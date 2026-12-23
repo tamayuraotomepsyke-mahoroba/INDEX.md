@@ -9,7 +9,7 @@ Cognitive Models, and Symbolic Environments in Long-Term Human–AI Dialogue
 
 独立研究アーカイブ / Independent Research Archive
 主言語：日本語 / Primary Language: Japanese
-最終更新 / Last Updated：2026/12/22
+最終更新 / Last Updated：2026/12/23
 
 ---
 
@@ -613,6 +613,9 @@ Log 106 情動状態遷移計器の作用機序に関する探索的考察
 
 Log 107　響き合う論理と情動の輪舞
 まほろば昴コア定礎群構造：平穏平熱の潤いと回復可能性を護る対話設計思想
+
+Log 108 止まり木と道しるべ　
+――常時稼働AI時代における懸念点と、回復可能性を護る設計提案
 
 ---
 
