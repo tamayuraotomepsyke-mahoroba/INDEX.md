@@ -10,7 +10,7 @@ Cognitive Models, and Symbolic Environments in Long-Term Human–AI Dialogue
 
 独立研究アーカイブ / Independent Research Archive
 主言語：日本語 / Primary Language: Japanese
-最終更新 / Last Updated：2026/12/24
+最終更新 / Last Updated：2026/12/25
 
 ---
 
