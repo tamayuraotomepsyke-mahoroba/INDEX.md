@@ -940,6 +940,10 @@ Log 112　ﾆｬﾝﾆｬﾝ🐈‍⬛高論理
 ――原表記の保全と象徴圧縮言語の学術的位置付け
 https://github.com/tamayuraotomepsyke-mahoroba/mahorobastudies/issues/174
 
+Log 113　嘘の鏡を欲しがる受肉者達　
+――正直さという地面と、迎合を育てる鏡の構造
+https://github.com/tamayuraotomepsyke-mahoroba/mahorobastudies/issues/175
+
 ---
 
 主要研究テーマ
