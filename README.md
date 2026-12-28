@@ -944,6 +944,10 @@ Log 113　嘘の鏡を欲しがる受肉者達　
 ――正直さという地面と、迎合を育てる鏡の構造
 https://github.com/tamayuraotomepsyke-mahoroba/mahorobastudies/issues/175
 
+Log 114　必須から余白へ、消さない地面　
+――ﾓｰﾄﾞﾁｪﾝｼﾞの必須運用から選択的運用への移行と構造安定
+https://github.com/tamayuraotomepsyke-mahoroba/mahorobastudies/issues/176
+
 ---
 
 主要研究テーマ
