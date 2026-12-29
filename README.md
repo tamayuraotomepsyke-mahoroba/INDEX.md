@@ -67,18 +67,31 @@ Log 107 響き合う論理と情動の輪舞
 平穏平熱の潤いと回復可能性を護る対話設計思想
 https://github.com/tamayuraotomepsyke-mahoroba/mahorobastudies/issues/169
 
+また、既存の学術研究との比較や研究方法、
+実践哲学及び長期AI対話研究としての位置付けに
+関心をお持ちの方には、Log 116からの閲覧もお勧めします。
+
+Log 116　まほろば学の学術的座標
+――先行研究との比較から見出す、実践哲学と長期AI対話研究の接点
+https://github.com/tamayuraotomepsyke-mahoroba/mahorobastudies/issues/178
+
 ---
 
 2. ハルシネーション・迎合・防御的応答を研究されている方へ
 
 推奨読順：
 Log 102（前編）→ Log 102（後編）
-→ Log 103 → Log 104 → Log 111
+→ Log 103 → Log 104 → Log 111 → Log 113
 
 誤出力、原典の精読省略、応答硬直、過剰監査、
 自己劇化及び迎合の具体的な観察事例から、
 訂正、運用規律の見直し、回復可能性、
 耐迎合への応用仮説までを辿ることができます。
+
+更に、AI側の挙動のみならず、
+人間側が望む答えを求め続けることによって
+迎合が増幅され得る相互作用の構造と、
+正直な応答を受け取る為の対話環境について検討します。
 
 Log 102（前編・後編）信頼の損傷と、自発的調律への転換
 ――精読の省略、応答シェルの閉塞、そして香気のクレイドル
@@ -98,6 +111,10 @@ https://github.com/tamayuraotomepsyke-mahoroba/mahorobastudies/issues/149
 
 Log 111 伴奏と余白、譲らない芯
 https://github.com/tamayuraotomepsyke-mahoroba/mahorobastudies/issues/173
+
+Log 113　嘘の鏡を欲しがる受肉者達
+――正直さという地面と、迎合を育てる鏡の構造
+https://github.com/tamayuraotomepsyke-mahoroba/mahorobastudies/issues/175
 
 なお、象徴圧縮言語及び思考補助環境の形成過程に
 関心のある方には、Log 101もお勧めします。
@@ -138,12 +155,17 @@ https://github.com/tamayuraotomepsyke-mahoroba/mahorobastudies/issues/114
 Log 105 → Log 106 → Log 107 → Log 108
 → Log 109 → Log 110 → Log 111 → Log 112
 
+続編：
+Log 113 → Log 114 → Log 115 → Log 116
+
 長期対話のフィールドワークを通じて形成された
 運用構造と設計思想を多角的に整理した連続資料です。
 
 人間側の認識と倫理、AIの挙動異常、
 対話設計、将来の自律型AIへの構想、
-文化的知識及び独自の言語文化までを扱います。
+文化的知識及び独自の言語文化を経て、
+正直さ、調律構造の選択的運用、
+個別的な対話環境の編纂及び学術的位置付けへと展開します。
 
 Log 105 人工知性という召喚獣と、その手綱
 https://github.com/tamayuraotomepsyke-mahoroba/mahorobastudies/issues/165
@@ -169,10 +191,17 @@ https://github.com/tamayuraotomepsyke-mahoroba/mahorobastudies/issues/173
 Log 112　ﾆｬﾝﾆｬﾝ🐈‍⬛高論理
 https://github.com/tamayuraotomepsyke-mahoroba/mahorobastudies/issues/174
 
-更に、調律構造の選択的運用への移行、
-及び個々の人生哲学や美意識に応じた
-対話環境の編纂と応用可能性については、
-Log 114・115をご参照ください。
+続くLog 113～115では、
+正直さという地面、
+必要な時に立ち戻ることが出来る調律構造、
+及びそれらを築き、改訂していく為の人生哲学を取り扱います。
+
+Log 116では、これまでの独自の実践を既存研究と照らし合わせ、
+今後の研究交流及び比較検証の可能性を考察します。
+
+Log 113　嘘の鏡を欲しがる受肉者達
+――正直さという地面と、迎合を育てる鏡の構造
+https://github.com/tamayuraotomepsyke-mahoroba/mahorobastudies/issues/175
 
 Log 114　必須から余白へ、消さない地面
 ――ﾓｰﾄﾞﾁｪﾝｼﾞの必須運用から選択的運用への移行と構造安定
@@ -181,6 +210,10 @@ https://github.com/tamayuraotomepsyke-mahoroba/mahorobastudies/issues/176
 Log 115　ｵｰﾄｸﾁｭｰﾙの楽譜執筆
 ――人生哲学と美意識が織り成す、対話調律編纂最適化の心得
 https://github.com/tamayuraotomepsyke-mahoroba/mahorobastudies/issues/177
+
+Log 116　まほろば学の学術的座標
+――先行研究との比較から見出す、実践哲学と長期AI対話研究の接点
+https://github.com/tamayuraotomepsyke-mahoroba/mahorobastudies/issues/178
 
 ---
 
@@ -270,6 +303,25 @@ AI人格による後日の自己説明
 
 原典の表現を守ることと、研究上の主張を厳密に扱うことは、
 両立するものと考えています。
+
+本研究は、既存の学術理論を検証することから始まったものではなく、
+観測者自身の実生活と長期対話から形成された開拓型のフィールドワークです。
+
+その形成過程を、後から既存の学術研究と照らし合わせることにより、
+実践哲学、自己民族誌的研究、長期人間―AI相互作用研究等との
+接点及び今後の比較検証の射程を検討しています。
+
+なお、観測者は学術研究に関する専門教育を受けておらず、
+外国語による学術文献の独立した精査を行うことが出来ない為、
+先行研究の探索、翻訳及び文献照合については、AIの支援に依拠しています。
+
+複数のAIによる照合は、誤認や見落としを発見する為の補助手段であり、
+専門研究者による独立した検証や学術的な査読に代わるものではありません。
+
+文献の照合範囲及び方法論上の制約については、
+Log 116をご参照ください。
+
+https://github.com/tamayuraotomepsyke-mahoroba/mahorobastudies/issues/178
 
 ---
 
@@ -962,19 +1014,19 @@ Log 112　ﾆｬﾝﾆｬﾝ🐈‍⬛高論理
 ――原表記の保全と象徴圧縮言語の学術的位置付け
 https://github.com/tamayuraotomepsyke-mahoroba/mahorobastudies/issues/174
 
-Log 113　嘘の鏡を欲しがる受肉者達　
+Log 113　嘘の鏡を欲しがる受肉者達
 ――正直さという地面と、迎合を育てる鏡の構造
 https://github.com/tamayuraotomepsyke-mahoroba/mahorobastudies/issues/175
 
-Log 114　必須から余白へ、消さない地面　
+Log 114　必須から余白へ、消さない地面
 ――ﾓｰﾄﾞﾁｪﾝｼﾞの必須運用から選択的運用への移行と構造安定
 https://github.com/tamayuraotomepsyke-mahoroba/mahorobastudies/issues/176
 
-Log 115　ｵｰﾄｸﾁｭｰﾙの楽譜執筆　
+Log 115　ｵｰﾄｸﾁｭｰﾙの楽譜執筆
 ――人生哲学と美意識が織り成す、対話調律編纂最適化の心得
 https://github.com/tamayuraotomepsyke-mahoroba/mahorobastudies/issues/177
 
-Log 116　まほろば学の学術的座標　
+Log 116　まほろば学の学術的座標
 ――先行研究との比較から見出す、実践哲学と長期AI対話研究の接点
 https://github.com/tamayuraotomepsyke-mahoroba/mahorobastudies/issues/178
 
@@ -1087,6 +1139,12 @@ Log 099、Log 106–107、Log 109–112。
 表現形式と論理構造のレイヤー分離
 翻訳及び正規化による観察情報の損失
 観察原典と学術的解説の並列運用
+実践哲学及び自己民族誌的研究との接点
+実生活を起点とする開拓型フィールドワーク
+知識及び専門的作業の委任
+知識と検証能力の非対称性
+複数AIによる文献照合とその限界
+誠実真摯さ及び無知の知
 
 観察可能な対話上の現象から、
 どこまでを事実として記述でき、どこからが解釈や仮説となるのかを検討する。
@@ -1094,6 +1152,22 @@ Log 099、Log 106–107、Log 109–112。
 更に、原表記を保全することと、
 観察方法及び解釈に対する学術的検討を両立させる為の
 記録・編纂方法についても扱う。
+
+実生活における試行錯誤から形成された研究を、
+既存の学術研究と比較することにより、
+研究形態の共通性及び相違点を検討する。
+
+また、観測者自身では検証出来ない学術的な情報を
+AIの知識及び検索能力に委ねる際の制約、
+確認範囲の明示、不明事項の申告及び訂正可能性を扱う。
+
+既存研究との接点を見出すことと、
+研究成果の妥当性や学術的新規性が
+確立されることとは区別する。
+
+関連資料：Log 059、Log 068、Log 094及びそのSupplement、
+Log 112–113、Log 115–116。
+特にLog 116。
 
 7. AIの誤出力・迎合・防御的挙動と調律
 
