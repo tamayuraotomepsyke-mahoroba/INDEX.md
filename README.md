@@ -9,7 +9,7 @@ Cognitive Models, and Symbolic Environments in Long-Term Human–AI Dialogue
 
 独立研究アーカイブ / Independent Research Archive
 主言語：日本語 / Primary Language: Japanese
-最終更新 / Last Updated：2026/12/29
+最終更新 / Last Updated：2026/12/30
 
 ---
 
@@ -973,6 +973,10 @@ https://github.com/tamayuraotomepsyke-mahoroba/mahorobastudies/issues/176
 Log 115　ｵｰﾄｸﾁｭｰﾙの楽譜執筆　
 ――人生哲学と美意識が織り成す、対話調律編纂最適化の心得
 https://github.com/tamayuraotomepsyke-mahoroba/mahorobastudies/issues/177
+
+Log 116　まほろば学の学術的座標　
+――先行研究との比較から見出す、実践哲学と長期AI対話研究の接点
+https://github.com/tamayuraotomepsyke-mahoroba/mahorobastudies/issues/178
 
 ---
 
