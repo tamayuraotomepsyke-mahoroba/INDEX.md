@@ -948,6 +948,10 @@ Log 114　必須から余白へ、消さない地面　
 ――ﾓｰﾄﾞﾁｪﾝｼﾞの必須運用から選択的運用への移行と構造安定
 https://github.com/tamayuraotomepsyke-mahoroba/mahorobastudies/issues/176
 
+Log 115　ｵｰﾄｸﾁｭｰﾙの楽譜執筆　
+――人生哲学と美意識が織り成す、対話調律編纂最適化の心得
+https://github.com/tamayuraotomepsyke-mahoroba/mahorobastudies/issues/177
+
 ---
 
 主要研究テーマ
