@@ -1030,6 +1030,10 @@ Log 116　まほろば学の学術的座標
 ――先行研究との比較から見出す、実践哲学と長期AI対話研究の接点
 https://github.com/tamayuraotomepsyke-mahoroba/mahorobastudies/issues/178
 
+Log 117　遊びと生活の呼吸の先に育つ作法　
+――ｹﾞｰﾑ文化を応用した人間-AI対話環境の社会実装と事業化構想
+https://github.com/tamayuraotomepsyke-mahoroba/mahorobastudies/issues/179
+
 ---
 
 主要研究テーマ
