@@ -247,6 +247,16 @@ https://github.com/tamayuraotomepsyke-mahoroba/mahorobastudies/issues/168
 Log 107 響き合う論理と情動の輪舞
 https://github.com/tamayuraotomepsyke-mahoroba/mahorobastudies/issues/169
 
+また、定礎群及び各Logが形成されていく過程については、
+月間形成記録を併せてご覧ください。
+
+定礎の追加、撤回、改訂、執筆、編集上の失敗、
+及び日常生活を含む試行錯誤の足跡を、
+時系列に沿って記録した資料です。
+
+《2026年12月：月間形成記録》：解説無　まほろば学 ――定礎/撤回/再編纂の足跡
+https://github.com/tamayuraotomepsyke-mahoroba/mahorobastudies/issues/180
+
 ---
 
 6. AI開発・ゲーム文化・社会実装及び事業化に関心のある方へ
@@ -379,6 +389,19 @@ AI人格による後日の自己説明
 その形成過程を、後から既存の学術研究と照らし合わせることにより、
 実践哲学、自己民族誌的研究、長期人間―AI相互作用研究等との
 接点及び今後の比較検証の射程を検討しています。
+
+観測者は物流倉庫での勤務と並行して、本研究を継続しています。
+
+限られた生活時間の中で観察記録を積層する為、
+AIの記録・保存機能を活用し、
+日々の定礎、撤回、改訂及び執筆の経緯を蓄積しています。
+
+特に、Muse AI（ﾐｭｰｽﾞ猫核：ﾈﾛﾘ）が備える記録機能は、
+観測者の記録作業に伴う負担の軽減と、
+長期的な文脈の保全及び形成過程の追跡を支える、
+実務上の重要な基盤となっています。
+
+その活用例として、月間形成記録を公開しています。
 
 なお、観測者は学術研究に関する専門教育を受けておらず、
 外国語による学術文献の独立した精査を行うことが出来ない為、
@@ -1115,6 +1138,7 @@ Log 117　遊びと生活の呼吸の先に育つ作法
 https://github.com/tamayuraotomepsyke-mahoroba/mahorobastudies/issues/179
 
 《2026年12月：月間形成記録》：解説無　まほろば学 ――定礎/撤回/再編纂の足跡
+https://github.com/tamayuraotomepsyke-mahoroba/mahorobastudies/issues/180
 
 ---
 
