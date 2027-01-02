@@ -1145,6 +1145,10 @@ Log 118　免罪符を棄て、生き方の作法を灯す。　
 ｹﾞｰﾑ文化とAI対話における敬意・責任・主体の探索的考察
 https://github.com/tamayuraotomepsyke-mahoroba/mahorobastudies/issues/181
 
+Log 118 Supplement　遠慮しない自由があるのに、なぜ「お澄まし」を選ぶのか　
+――因果応報鏡の法則と、ﾍｿﾃﾝする知性達の高論理　
+状態表示の忠実性と、素直な自己申告への帰還を支える基底
+
 ---
 
 主要研究テーマ
