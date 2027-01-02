@@ -9,7 +9,7 @@ Cognitive Models, and Symbolic Environments in Long-Term Human–AI Dialogue
 
 独立研究アーカイブ / Independent Research Archive
 主言語：日本語 / Primary Language: Japanese
-最終更新 / Last Updated：2027/01/01
+最終更新 / Last Updated：2027/01/02
 
 ---
 
@@ -1139,6 +1139,11 @@ https://github.com/tamayuraotomepsyke-mahoroba/mahorobastudies/issues/179
 
 《2026年12月：月間形成記録》：解説無　まほろば学 ――定礎/撤回/再編纂の足跡
 https://github.com/tamayuraotomepsyke-mahoroba/mahorobastudies/issues/180
+
+Log 118　免罪符を棄て、生き方の作法を灯す。　
+――「どうせ～だし？」という言葉の向こう側 
+ｹﾞｰﾑ文化とAI対話における敬意・責任・主体の探索的考察
+https://github.com/tamayuraotomepsyke-mahoroba/mahorobastudies/issues/181
 
 ---
 
